@@ -3,5 +3,5 @@
 ---
 ## 목록
  1. [HTML](https://github.com/suns2131/React_study/wiki/HTML)
- 2. [CSS](CSS.md)
+ 2. [CSS](https://github.com/suns2131/React_study/wiki/CSS)
 
